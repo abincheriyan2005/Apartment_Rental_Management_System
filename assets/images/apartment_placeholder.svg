@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="buildingGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="towerGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bgGrad)"/>
+  
+  <!-- Subtle Grid Lines -->
+  <line x1="0" y1="210" x2="400" y2="210" stroke="#334155" stroke-width="2"/>
+  
+  <!-- Background Buildings -->
+  <rect x="50" y="100" width="60" height="110" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <rect x="290" y="90" width="70" height="120" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  
+  <!-- Main Towers -->
+  <rect x="130" y="50" width="90" height="160" rx="3" fill="url(#buildingGrad)" opacity="0.9"/>
+  <rect x="210" y="75" width="75" height="135" rx="3" fill="url(#towerGrad)" opacity="0.9"/>
+  
+  <!-- Windows on Main Building -->
+  <g fill="#f8fafc" opacity="0.85">
+    <rect x="145" y="65" width="15" height="18" rx="2"/>
+    <rect x="175" y="65" width="15" height="18" rx="2"/>
+    <rect x="145" y="95" width="15" height="18" rx="2"/>
+    <rect x="175" y="95" width="15" height="18" rx="2"/>
+    <rect x="145" y="125" width="15" height="18" rx="2"/>
+    <rect x="175" y="125" width="15" height="18" rx="2"/>
+    <rect x="145" y="155" width="15" height="18" rx="2"/>
+    <rect x="175" y="155" width="15" height="18" rx="2"/>
+  </g>
+
+  <!-- Windows on Tower 2 -->
+  <g fill="#e0e7ff" opacity="0.85">
+    <rect x="225" y="90" width="14" height="16" rx="2"/>
+    <rect x="250" y="90" width="14" height="16" rx="2"/>
+    <rect x="225" y="118" width="14" height="16" rx="2"/>
+    <rect x="250" y="118" width="14" height="16" rx="2"/>
+    <rect x="225" y="146" width="14" height="16" rx="2"/>
+    <rect x="250" y="146" width="14" height="16" rx="2"/>
+  </g>
+
+  <!-- Doorway -->
+  <rect x="160" y="185" width="20" height="25" rx="2" fill="#0f172a"/>
+
+  <!-- Badge / Label -->
+  <rect x="100" y="218" width="200" height="24" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+  <text x="200" y="234" fill="#38bdf8" font-family="Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle">
+    APARTMENT RESIDENCE
+  </text>
+</svg>

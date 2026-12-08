@@ -1,0 +1,9 @@
+DELIMITER //
+
+CREATE PROCEDURE GetAllListings()
+BEGIN
+    SELECT *
+    FROM listing;
+END //
+
+DELIMITER ;

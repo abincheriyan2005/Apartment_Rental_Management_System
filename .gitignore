@@ -1,0 +1,39 @@
+
+# Environment and sensitive information
+.env
+.env.*
+!.env.example
+config.local.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Node dependencies (if used)
+node_modules/
+
+# Build and distribution folders
+dist/
+build/
+
+# Database backup files
+*.sql.zip
+*.dump
+*.bak
+
+# Cache files
+.cache/
